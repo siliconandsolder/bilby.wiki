@@ -10,4 +10,4 @@
 | int/float | sin(int/float value) | Returns the sine of an int or float |
 | int/float | sqr(int/float value) | Returns the square root of an int or float |
 | int/float | tan(int/float value) | Returns the tangent of an int or float |
-| int/float | sin(int/float base, int/float pow) | Returns base to the power of pow|
+| int/float | pow(int/float base, int/float pow) | Returns base to the power of pow|
