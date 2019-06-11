@@ -8,7 +8,14 @@ Currently, Bilby is a Windows-only language. It was designed and compiled with V
 * lib-x64/bilbylib-mt-gd.lib - Debug x64
 * lib-x64/bilbylib-mt.lib - Release x64
 
-The debug libraries may be useful if you plan on running Bilby inside of a C++ program, but since makes use of the BOOST libraries math functions, I recommend using the release libraries in order to mitigate any performance issues.
+The debug libraries may be useful if you plan on running Bilby inside of a C++ program, but since Bilby makes use of the BOOST libraries' math functions, I recommend using the release libraries in order to mitigate any performance issues.
+
+Bilby was developed with version 1.68.0 of the BOOST libraries. Ensure that you have installed BOOST for the following Visual Studio configurations:
+* Debug x86
+* Release x86
+* Debug x64
+* Release x64
+
 
 Here's how to set up a C++ environment to use the Bilby libraries:
 
