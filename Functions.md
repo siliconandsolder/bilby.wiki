@@ -11,3 +11,10 @@
 | float | sqr(float value) | Returns the square root of a float |
 | float | tan(float value) | Returns the tangent of a float |
 | float | pow(float base, float pow) | Returns base to the power of pow |
+
+## Native Time Functions
+| Return Type | Function | Description|
+| ------------- |:-------------:| ------------- |
+| word | datetime() | Returns the date and time in the computer's time zone |
+| word | datetimeUTC() | Returns the UTC date and time |
+| int | epoch() | Returns the number of seconds since the Epoch (1 January 1970) |
